@@ -58,7 +58,7 @@ jobs:
           tags: guide-app:ci
           cache-from: type=gha
           cache-to: type=gha,mode=max
-      - name: Smoke test the container (no API key: health only)
+      - name: "Smoke test the container (no API key: health only)"
         run: |
           docker run -d --name app -p 8080:${APP_PORT} guide-app:ci
           for _ in $(seq 1 30); do
